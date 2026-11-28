@@ -31562,7 +31562,28 @@
       "transliteration": "Ano messeeji, hazukashii.",
       "category": "Feelings",
       "generated_at": "2026-11-28T11:09:08.088635"
+    },
+    {
+      "english": "Can you tell me the time, please?",
+      "japanese": "すみません、今の時刻はわかりますか。",
+      "transliteration": "Sumimasen, ima no jikoku wa wakarimasu ka.",
+      "category": "Time",
+      "generated_at": "2026-11-28T17:56:58.834231"
+    },
+    {
+      "english": "It’s almost noon, I think.",
+      "japanese": "もうすぐ昼だと思います。",
+      "transliteration": "Mou sugu hiru da to omoimasu.",
+      "category": "Time",
+      "generated_at": "2026-11-28T17:56:58.834246"
+    },
+    {
+      "english": "I need to leave by 6.",
+      "japanese": "6時までに出ないと。",
+      "transliteration": "Roku-ji made ni denai to.",
+      "category": "Time",
+      "generated_at": "2026-11-28T17:56:58.834249"
     }
   ],
-  "last_updated": "2026-11-28T11:09:08.088637"
+  "last_updated": "2026-11-28T17:56:58.834251"
 }
