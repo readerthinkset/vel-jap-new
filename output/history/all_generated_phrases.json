@@ -31583,7 +31583,28 @@
       "transliteration": "Roku-ji made ni denai to.",
       "category": "Time",
       "generated_at": "2026-11-28T17:56:58.834249"
+    },
+    {
+      "english": "Please forgive me for the trouble.",
+      "japanese": "ご迷惑をおかけして、すみません。",
+      "transliteration": "Gomeiwaku o okakite, sumimasen.",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:52:54.456275"
+    },
+    {
+      "english": "It's okay, we can try again.",
+      "japanese": "大丈夫、もう一回やろう。",
+      "transliteration": "Daijoubu, mou ikkai yarou.",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:52:54.456289"
+    },
+    {
+      "english": "Where do I pay, please?",
+      "japanese": "お支払いは、どこですか。",
+      "transliteration": "Oshiharai wa, doko desu ka.",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:52:54.456291"
     }
   ],
-  "last_updated": "2026-11-28T17:56:58.834251"
+  "last_updated": "2026-11-29T02:52:54.456293"
 }
