@@ -31625,7 +31625,28 @@
       "transliteration": "Asa no yotei ga, kokoro o totonoeru.",
       "category": "Wisdom",
       "generated_at": "2026-11-29T11:15:53.420888"
+    },
+    {
+      "english": "You belong here, trust yourself",
+      "japanese": "ここにいていい、信じて",
+      "transliteration": "Koko ni ite ii, shinjite",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:30:10.748060"
+    },
+    {
+      "english": "Calm down, and say it",
+      "japanese": "落ち着いて、言ってみて",
+      "transliteration": "Ochitsuite, itte mite",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:30:10.748075"
+    },
+    {
+      "english": "Slow is fine, keep moving",
+      "japanese": "ゆっくりでいい、進もう",
+      "transliteration": "Yukkuri de ii, susumo u",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:30:10.748076"
     }
   ],
-  "last_updated": "2026-11-29T11:15:53.420890"
+  "last_updated": "2026-11-29T18:30:10.748079"
 }
