@@ -31709,7 +31709,28 @@
       "transliteration": "Kono seki wa shitei desu ka, soretomo aitemasu ka.",
       "category": "Basic Phrases",
       "generated_at": "2026-11-30T23:06:56.239275"
+    },
+    {
+      "english": "Wait a second, I’m almost done.",
+      "japanese": "ちょっと待って、もうすぐ終わるよ。",
+      "transliteration": "Chotto matte, mou sugu owaru yo.",
+      "category": "Patience",
+      "generated_at": "2026-12-01T10:38:08.064107"
+    },
+    {
+      "english": "Hang on, I’ll be right there.",
+      "japanese": "待ってて、すぐ行くからね。",
+      "transliteration": "Mattete, sugu iku kara ne.",
+      "category": "Patience",
+      "generated_at": "2026-12-01T10:38:08.064121"
+    },
+    {
+      "english": "Take your time, I understand.",
+      "japanese": "ゆっくりでいいよ、わかってる。",
+      "transliteration": "Yukkuri de ii yo, wakatteru.",
+      "category": "Patience",
+      "generated_at": "2026-12-01T10:38:08.064122"
     }
   ],
-  "last_updated": "2026-11-30T23:06:56.239277"
+  "last_updated": "2026-12-01T10:38:08.064124"
 }
