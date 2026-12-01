@@ -31730,7 +31730,28 @@
       "transliteration": "Yukkuri de ii yo, wakatteru.",
       "category": "Patience",
       "generated_at": "2026-12-01T10:38:08.064122"
+    },
+    {
+      "english": "Breathe normally, and come back gently.",
+      "japanese": "いつもどおり呼吸して、やさしく戻る。",
+      "transliteration": "Itsumodoori kokyuu shite, yasashiku modoru.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T20:10:21.518520"
+    },
+    {
+      "english": "Let your thoughts be, without judgment.",
+      "japanese": "考えはそのままにして、ただ見守る。",
+      "transliteration": "Kangae wa sono mama ni shite, tada mimamoru.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T20:10:21.518532"
+    },
+    {
+      "english": "Soften your gaze, and stay calm.",
+      "japanese": "視線をゆるめて、落ち着こう。",
+      "transliteration": "Shisen o yurumete, ochitsukou.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T20:10:21.518534"
     }
   ],
-  "last_updated": "2026-12-01T10:38:08.064124"
+  "last_updated": "2026-12-01T20:10:21.518536"
 }
