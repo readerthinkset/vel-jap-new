@@ -31772,7 +31772,28 @@
       "transliteration": "Sukoshi yukkuri nagashite ne",
       "category": "Music",
       "generated_at": "2026-12-02T07:33:24.708535"
+    },
+    {
+      "english": "Go straight, then turn right.",
+      "japanese": "まっすぐ行って、右に曲がってください。",
+      "transliteration": "Massugu itte, migi ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:18:21.861919"
+    },
+    {
+      "english": "Head north, then take a left.",
+      "japanese": "北に進んで、左に曲がってください。",
+      "transliteration": "Kita ni susunde, hidari ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:18:21.861937"
+    },
+    {
+      "english": "Turn left, right after the store.",
+      "japanese": "店のすぐあとで左に曲がってください。",
+      "transliteration": "Mise no sugu ato de hidari ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:18:21.861939"
     }
   ],
-  "last_updated": "2026-12-02T07:33:24.708538"
+  "last_updated": "2026-12-02T17:18:21.861941"
 }
