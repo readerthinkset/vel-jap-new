@@ -31751,7 +31751,28 @@
       "transliteration": "Shisen o yurumete, ochitsukou.",
       "category": "Mindfulness",
       "generated_at": "2026-12-01T20:10:21.518534"
+    },
+    {
+      "english": "This song makes me want to dance.",
+      "japanese": "この曲で踊りたくなる。",
+      "transliteration": "Kono kyoku de odoritaku naru",
+      "category": "Music",
+      "generated_at": "2026-12-02T07:33:24.708517"
+    },
+    {
+      "english": "What song is this, exactly?",
+      "japanese": "これ、いったい何の曲ですか。",
+      "transliteration": "Kore, ittai nan no kyoku desu ka",
+      "category": "Music",
+      "generated_at": "2026-12-02T07:33:24.708533"
+    },
+    {
+      "english": "Play it a little slower, please.",
+      "japanese": "少しゆっくり流してね。",
+      "transliteration": "Sukoshi yukkuri nagashite ne",
+      "category": "Music",
+      "generated_at": "2026-12-02T07:33:24.708535"
     }
   ],
-  "last_updated": "2026-12-01T20:10:21.518536"
+  "last_updated": "2026-12-02T07:33:24.708538"
 }
