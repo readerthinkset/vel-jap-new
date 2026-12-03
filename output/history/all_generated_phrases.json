@@ -31814,7 +31814,28 @@
       "transliteration": "Chiisana koto ga, yasashiku ichinichi o kureru.",
       "category": "Happiness",
       "generated_at": "2026-12-03T01:20:36.307439"
+    },
+    {
+      "english": "Call 119 for a fire, now.",
+      "japanese": "今すぐ119番に電話してください。",
+      "transliteration": "Ima sugu 119ban ni denwa shite kudasai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T12:16:44.647552"
+    },
+    {
+      "english": "Someone fell down, call for help.",
+      "japanese": "誰かが転んだ、助けてください。",
+      "transliteration": "Dareka ga koronda, tasukete kudasai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T12:16:44.647569"
+    },
+    {
+      "english": "I got burned, it hurts a lot.",
+      "japanese": "やけどしました、すごく痛いです。",
+      "transliteration": "Yakedo shimashita, sugoku itai desu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T12:16:44.647572"
     }
   ],
-  "last_updated": "2026-12-03T01:20:36.307442"
+  "last_updated": "2026-12-03T12:16:44.647574"
 }
