@@ -31835,7 +31835,28 @@
       "transliteration": "Yakedo shimashita, sugoku itai desu.",
       "category": "Emergency",
       "generated_at": "2026-12-03T12:16:44.647572"
+    },
+    {
+      "english": "I want miso soup, please.",
+      "japanese": "味噌汁をください。",
+      "transliteration": "Misoshiru o kudasai.",
+      "category": "Food",
+      "generated_at": "2026-12-03T21:26:46.758217"
+    },
+    {
+      "english": "Could I get a side salad?",
+      "japanese": "サラダの付け合わせはありますか。",
+      "transliteration": "Sarada no tsukekawase wa arimasu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-03T21:26:46.758230"
+    },
+    {
+      "english": "Is this sauce spicy?",
+      "japanese": "このソースは辛いですか。",
+      "transliteration": "Kono soosu wa karai desu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-03T21:26:46.758231"
     }
   ],
-  "last_updated": "2026-12-03T12:16:44.647574"
+  "last_updated": "2026-12-03T21:26:46.758233"
 }
