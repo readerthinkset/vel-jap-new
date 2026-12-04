@@ -31856,7 +31856,28 @@
       "transliteration": "Kono soosu wa karai desu ka.",
       "category": "Food",
       "generated_at": "2026-12-03T21:26:46.758231"
+    },
+    {
+      "english": "I need to rest today, please.",
+      "japanese": "今日は休みたいです、お願いします。",
+      "transliteration": "Kyou wa yasumitai desu, onegai shimasu.",
+      "category": "Health",
+      "generated_at": "2026-12-04T03:45:51.830960"
+    },
+    {
+      "english": "My throat hurts, I’m not okay.",
+      "japanese": "のどが痛いです、大丈夫じゃないです。",
+      "transliteration": "Nodo ga itai desu, daijoubu janai desu.",
+      "category": "Health",
+      "generated_at": "2026-12-04T03:45:51.830973"
+    },
+    {
+      "english": "I have a headache, please help.",
+      "japanese": "頭が痛いです、助けてください。",
+      "transliteration": "Atama ga itai desu, tasukete kudasai.",
+      "category": "Health",
+      "generated_at": "2026-12-04T03:45:51.830974"
     }
   ],
-  "last_updated": "2026-12-03T21:26:46.758233"
+  "last_updated": "2026-12-04T03:45:51.830976"
 }
