@@ -31877,7 +31877,28 @@
       "transliteration": "Atama ga itai desu, tasukete kudasai.",
       "category": "Health",
       "generated_at": "2026-12-04T03:45:51.830974"
+    },
+    {
+      "english": "I want your hand in mine.",
+      "japanese": "あなたの手を、握りたい。",
+      "transliteration": "Anata no te o, nigiritai.",
+      "category": "Love",
+      "generated_at": "2026-12-04T10:58:15.822072"
+    },
+    {
+      "english": "I choose you, every single day.",
+      "japanese": "毎日、あなたを選ぶよ。",
+      "transliteration": "Mainichi, anata o erabu yo.",
+      "category": "Love",
+      "generated_at": "2026-12-04T10:58:15.822084"
+    },
+    {
+      "english": "Your voice makes me feel safe.",
+      "japanese": "あなたの声で、安心する。",
+      "transliteration": "Anata no koe de, anshin suru.",
+      "category": "Love",
+      "generated_at": "2026-12-04T10:58:15.822086"
     }
   ],
-  "last_updated": "2026-12-04T03:45:51.830976"
+  "last_updated": "2026-12-04T10:58:15.822088"
 }
