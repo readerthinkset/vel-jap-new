@@ -31919,7 +31919,28 @@
       "transliteration": "Hanasu yori, koudou shite manabou.",
       "category": "Growth",
       "generated_at": "2026-12-04T18:41:19.240571"
+    },
+    {
+      "english": "I have two cups left, sorry.",
+      "japanese": "カップが二つしか残ってないよ、ごめんね。",
+      "transliteration": "Kappu ga futatsu shika nokottenai yo, gomen ne.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T03:25:07.441494"
+    },
+    {
+      "english": "Can you count to five with me?",
+      "japanese": "一緒に五まで数えてくれる？",
+      "transliteration": "Issho ni itsu made kazoete kureru?",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T03:25:07.441512"
+    },
+    {
+      "english": "It's six minutes past ten.",
+      "japanese": "十時六分だよ。",
+      "transliteration": "Juuji roppun dayo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T03:25:07.441515"
     }
   ],
-  "last_updated": "2026-12-04T18:41:19.240573"
+  "last_updated": "2026-12-05T03:25:07.441518"
 }
