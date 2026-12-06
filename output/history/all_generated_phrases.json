@@ -32024,7 +32024,28 @@
       "transliteration": "Mēru wa watashi ga taiō shimasu.",
       "category": "Work",
       "generated_at": "2026-12-06T11:12:20.458629"
+    },
+    {
+      "english": "Thanks for noticing my small mistake.",
+      "japanese": "気づいてくれてありがとう、助かりました。",
+      "transliteration": "Kizuite kurete arigatou, tasukarimashita.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T18:30:24.753901"
+    },
+    {
+      "english": "Take my seat, please. I insist.",
+      "japanese": "席どうぞ、遠慮しないでください。",
+      "transliteration": "Seki douzo, enryo shinaide kudasai.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T18:30:24.753914"
+    },
+    {
+      "english": "You’re welcome—no worries at all.",
+      "japanese": "どういたしまして、気にしないで。",
+      "transliteration": "Dou itashimashite, ki ni shinaide.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T18:30:24.753915"
     }
   ],
-  "last_updated": "2026-12-06T11:12:20.458631"
+  "last_updated": "2026-12-06T18:30:24.753917"
 }
