@@ -32003,7 +32003,28 @@
       "transliteration": "Chiisana kachiwa, tsumikasanaru yo.",
       "category": "Strength",
       "generated_at": "2026-12-06T03:01:20.574632"
+    },
+    {
+      "english": "I need to leave a bit early.",
+      "japanese": "少し早く帰らないといけません。",
+      "transliteration": "Sukoshi hayaku kaeranai to ikemasen.",
+      "category": "Work",
+      "generated_at": "2026-12-06T11:12:20.458610"
+    },
+    {
+      "english": "Could you review this before tomorrow?",
+      "japanese": "明日の前にこれ、見直してくれますか。",
+      "transliteration": "Ashita no mae ni kore, minaoshite kuremasu ka.",
+      "category": "Work",
+      "generated_at": "2026-12-06T11:12:20.458627"
+    },
+    {
+      "english": "I’ll handle the email, please.",
+      "japanese": "メールは私が対応します。",
+      "transliteration": "Mēru wa watashi ga taiō shimasu.",
+      "category": "Work",
+      "generated_at": "2026-12-06T11:12:20.458629"
     }
   ],
-  "last_updated": "2026-12-06T03:01:20.574634"
+  "last_updated": "2026-12-06T11:12:20.458631"
 }
