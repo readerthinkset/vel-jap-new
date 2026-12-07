@@ -32066,7 +32066,28 @@
       "transliteration": "Machi no ue ni kumo ga mokumoku.",
       "category": "Weather",
       "generated_at": "2026-12-07T03:05:06.047792"
+    },
+    {
+      "english": "The dog is bringing me a ball, now.",
+      "japanese": "犬がボールを持ってきてるよ、今。",
+      "transliteration": "Inu ga booru o motte ki teru yo, ima.",
+      "category": "Animals",
+      "generated_at": "2026-12-07T12:25:19.269921"
+    },
+    {
+      "english": "The squirrel is climbing up the tree.",
+      "japanese": "リスが木に登ってる。",
+      "transliteration": "Risu ga ki ni nobot teru.",
+      "category": "Animals",
+      "generated_at": "2026-12-07T12:25:19.269935"
+    },
+    {
+      "english": "A frog is sitting beside the pond.",
+      "japanese": "カエルが池のそばに座ってる。",
+      "transliteration": "Kaeru ga ike no soba ni suwatteru.",
+      "category": "Animals",
+      "generated_at": "2026-12-07T12:25:19.269937"
     }
   ],
-  "last_updated": "2026-12-07T03:05:06.047794"
+  "last_updated": "2026-12-07T12:25:19.269939"
 }
