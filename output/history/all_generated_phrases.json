@@ -32045,7 +32045,28 @@
       "transliteration": "Dou itashimashite, ki ni shinaide.",
       "category": "Kindness",
       "generated_at": "2026-12-06T18:30:24.753915"
+    },
+    {
+      "english": "The weather is clear right now.",
+      "japanese": "今は天気が晴れてるよ。",
+      "transliteration": "Ima wa tenki ga hareteru yo.",
+      "category": "Weather",
+      "generated_at": "2026-12-07T03:05:06.047773"
+    },
+    {
+      "english": "The sun is out, so comfy.",
+      "japanese": "日が出てて、過ごしやすい。",
+      "transliteration": "Hi ga dete te, sugoshi yasui.",
+      "category": "Weather",
+      "generated_at": "2026-12-07T03:05:06.047791"
+    },
+    {
+      "english": "Clouds are piling up over town.",
+      "japanese": "町の上に雲がもくもく。",
+      "transliteration": "Machi no ue ni kumo ga mokumoku.",
+      "category": "Weather",
+      "generated_at": "2026-12-07T03:05:06.047792"
     }
   ],
-  "last_updated": "2026-12-06T18:30:24.753917"
+  "last_updated": "2026-12-07T03:05:06.047794"
 }
