@@ -32150,7 +32150,28 @@
       "transliteration": "Choushoku wa nanji kara desu ka",
       "category": "Travel",
       "generated_at": "2026-12-08T13:49:17.058504"
+    },
+    {
+      "english": "This app won’t load, please wait.",
+      "japanese": "このアプリが開きません、少し待って。",
+      "transliteration": "Kono apuri ga hirakimasen, sukoshi matte.",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:35.739335"
+    },
+    {
+      "english": "I found a new update available.",
+      "japanese": "新しいアップデートを見つけました。",
+      "transliteration": "Atarashii appudēto o mitsukemashita.",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:35.739350"
+    },
+    {
+      "english": "Could you restart your router?",
+      "japanese": "ルーターを再起動してくれますか。",
+      "transliteration": "Rūtā o saikidō shite kuremasu ka.",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:35.739352"
     }
   ],
-  "last_updated": "2026-12-08T13:49:17.058506"
+  "last_updated": "2026-12-08T21:44:35.739354"
 }
