@@ -32129,7 +32129,28 @@
       "transliteration": "Kyou mo ii shunkan ni kizuku",
       "category": "Positive Life",
       "generated_at": "2026-12-08T07:28:15.070418"
+    },
+    {
+      "english": "I’d like to check in early, please.",
+      "japanese": "早めにチェックインしたいです。",
+      "transliteration": "Hayame ni chekkuin shitai desu",
+      "category": "Travel",
+      "generated_at": "2026-12-08T13:49:17.058485"
+    },
+    {
+      "english": "Do you have a room tonight?",
+      "japanese": "今夜、空いている部屋はありますか。",
+      "transliteration": "Kon'ya aiteiru heya wa arimasu ka",
+      "category": "Travel",
+      "generated_at": "2026-12-08T13:49:17.058502"
+    },
+    {
+      "english": "What time is breakfast served?",
+      "japanese": "朝食は何時からですか。",
+      "transliteration": "Choushoku wa nanji kara desu ka",
+      "category": "Travel",
+      "generated_at": "2026-12-08T13:49:17.058504"
     }
   ],
-  "last_updated": "2026-12-08T07:28:15.070419"
+  "last_updated": "2026-12-08T13:49:17.058506"
 }
