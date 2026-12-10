@@ -32213,7 +32213,28 @@
       "transliteration": "Nani ga atte mo iu yo.",
       "category": "Courage",
       "generated_at": "2026-12-09T15:46:00.729496"
+    },
+    {
+      "english": "My head is pounding, I can’t sleep.",
+      "japanese": "頭がガンガンして、眠れません。",
+      "transliteration": "Atama ga gangan shite, nemaremasen.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-10T00:34:33.271068"
+    },
+    {
+      "english": "I twisted my ankle, it’s sore.",
+      "japanese": "足首をひねって、痛いです。",
+      "transliteration": "Ashikubi o hinet te, itai desu.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-10T00:34:33.271088"
+    },
+    {
+      "english": "My shoulder feels sore, especially today.",
+      "japanese": "肩が痛いです、特に今日は。",
+      "transliteration": "Kata ga itai desu, teki ni kyou wa.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-10T00:34:33.271089"
     }
   ],
-  "last_updated": "2026-12-09T15:46:00.729498"
+  "last_updated": "2026-12-10T00:34:33.271091"
 }
