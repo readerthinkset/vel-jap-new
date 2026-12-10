@@ -32255,7 +32255,28 @@
       "transliteration": "Kyou no chiisana shitsumon ga jishin ni naru.",
       "category": "Inspiration",
       "generated_at": "2026-12-10T10:13:29.729066"
+    },
+    {
+      "english": "Excuse me, where can I sit?",
+      "japanese": "すみません、どこに座れますか。",
+      "transliteration": "Sumimasen, doko ni suwaremasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T17:30:46.775313"
+    },
+    {
+      "english": "How do I get to Shibuya?",
+      "japanese": "渋谷へはどう行けばいいですか。",
+      "transliteration": "Shibuya e wa dō ikeba ii desu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T17:30:46.775330"
+    },
+    {
+      "english": "I’m allergic to peanuts, sorry.",
+      "japanese": "すみません、ピーナッツはだめです。",
+      "transliteration": "Sumimasen, Pīnattsu wa dame desu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T17:30:46.775332"
     }
   ],
-  "last_updated": "2026-12-10T10:13:29.729068"
+  "last_updated": "2026-12-10T17:30:46.775335"
 }
