@@ -32276,7 +32276,28 @@
       "transliteration": "Sumimasen, Pīnattsu wa dame desu.",
       "category": "Common Expressions",
       "generated_at": "2026-12-10T17:30:46.775332"
+    },
+    {
+      "english": "Thank you for listening to me, today.",
+      "japanese": "今日、話を聞いてくれてありがとう。",
+      "transliteration": "Kyou, hanashi o kiite kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T03:02:05.901785"
+    },
+    {
+      "english": "I appreciate you, for your quick help.",
+      "japanese": "すぐ助けてくれて、ありがとう。",
+      "transliteration": "Sugu tasukete kurete, arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T03:02:05.901800"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "japanese": "気にかけてくれてありがとう。",
+      "transliteration": "Ki ni kakete kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T03:02:05.901801"
     }
   ],
-  "last_updated": "2026-12-10T17:30:46.775335"
+  "last_updated": "2026-12-11T03:02:05.901803"
 }
