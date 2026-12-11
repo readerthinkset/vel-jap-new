@@ -32318,7 +32318,28 @@
       "transliteration": "Chichi wa itsumo genkiづukete kureru.",
       "category": "Family Terms",
       "generated_at": "2026-12-11T11:27:12.491151"
+    },
+    {
+      "english": "The leaves are turning orange, wow.",
+      "japanese": "木の葉がオレンジに色づいてきた、わあ。",
+      "transliteration": "Ki no ha ga orenji ni irozuite kita, waa.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T18:54:33.577264"
+    },
+    {
+      "english": "A soft breeze is blowing right now.",
+      "japanese": "やさしい風が、いま吹いています。",
+      "transliteration": "Yasashii kaze ga, ima fuiteimasu.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T18:54:33.577275"
+    },
+    {
+      "english": "The clouds look heavy, maybe rain.",
+      "japanese": "雲が重そうだな、たぶん雨。",
+      "transliteration": "Kumo ga omosou da na, tabun ame.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T18:54:33.577277"
     }
   ],
-  "last_updated": "2026-12-11T11:27:12.491153"
+  "last_updated": "2026-12-11T18:54:33.577279"
 }
