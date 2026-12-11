@@ -32297,7 +32297,28 @@
       "transliteration": "Ki ni kakete kurete arigatou.",
       "category": "Gratitude",
       "generated_at": "2026-12-11T03:02:05.901801"
+    },
+    {
+      "english": "My brother saved my seat.",
+      "japanese": "弟が席を取ってくれた。",
+      "transliteration": "Otōto ga seki o totte kureta.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:27:12.491134"
+    },
+    {
+      "english": "I asked my sister for help.",
+      "japanese": "姉に手伝ってもらった。",
+      "transliteration": "Ane ni tetsudatte mora ta.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:27:12.491150"
+    },
+    {
+      "english": "Dad always cheers me up.",
+      "japanese": "父はいつも元気づけてくれる。",
+      "transliteration": "Chichi wa itsumo genkiづukete kureru.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:27:12.491151"
     }
   ],
-  "last_updated": "2026-12-11T03:02:05.901803"
+  "last_updated": "2026-12-11T11:27:12.491153"
 }
