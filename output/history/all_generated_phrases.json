@@ -32360,7 +32360,28 @@
       "transliteration": "Oseki ni douzo, yob i shimasu",
       "category": "Culture",
       "generated_at": "2026-12-12T03:01:49.467170"
+    },
+    {
+      "english": "Where is the bus stop?",
+      "japanese": "バス停はどこですか。",
+      "transliteration": "Basu-tei wa doko desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T11:44:44.898558"
+    },
+    {
+      "english": "I’d like to buy a ticket.",
+      "japanese": "切符を買いたいです。",
+      "transliteration": "Kippu o kaitai desu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T11:44:44.898573"
+    },
+    {
+      "english": "What time is the next train?",
+      "japanese": "次の電車は何時ですか。",
+      "transliteration": "Tsugi no densha wa nanji desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T11:44:44.898574"
     }
   ],
-  "last_updated": "2026-12-12T03:01:49.467173"
+  "last_updated": "2026-12-12T11:44:44.898575"
 }
