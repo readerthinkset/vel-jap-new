@@ -32339,7 +32339,28 @@
       "transliteration": "Kumo ga omosou da na, tabun ame.",
       "category": "Nature",
       "generated_at": "2026-12-11T18:54:33.577277"
+    },
+    {
+      "english": "Please use your bag in the bin.",
+      "japanese": "かばんは回収ボックスへ入れてください。",
+      "transliteration": "Kaban wa kaishu bokkusu e irete kudasai",
+      "category": "Culture",
+      "generated_at": "2026-12-12T03:01:49.467151"
+    },
+    {
+      "english": "No photos here, please, thanks.",
+      "japanese": "ここは写真禁止です、お願いします。",
+      "transliteration": "Koko wa shashin kinshi desu, onegaishimasu",
+      "category": "Culture",
+      "generated_at": "2026-12-12T03:01:49.467167"
+    },
+    {
+      "english": "Take a seat, we’ll call you.",
+      "japanese": "お席にどうぞ、お呼びします。",
+      "transliteration": "Oseki ni douzo, yob i shimasu",
+      "category": "Culture",
+      "generated_at": "2026-12-12T03:01:49.467170"
     }
   ],
-  "last_updated": "2026-12-11T18:54:33.577279"
+  "last_updated": "2026-12-12T03:01:49.467173"
 }
