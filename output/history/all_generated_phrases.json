@@ -32444,7 +32444,28 @@
       "transliteration": "Tanoshii kisetsu ni narimasu you ni.",
       "category": "Holidays",
       "generated_at": "2026-12-13T09:30:09.152149"
+    },
+    {
+      "english": "I play soccer with my friends, weekly.",
+      "japanese": "友だちとサッカーを週にやります。",
+      "transliteration": "Tomodachi to sakkaa o shuu ni yarimasu.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T16:57:31.450673"
+    },
+    {
+      "english": "I stretch before I start training.",
+      "japanese": "トレーニングの前にストレッチします。",
+      "transliteration": "Toreeningu no mae ni sutretchi shimasu.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T16:57:31.450691"
+    },
+    {
+      "english": "My coach is tough but fair, today.",
+      "japanese": "今日、コーチは厳しいけど親切です。",
+      "transliteration": "Kyou, koochi wa kibishii kedo shinsetsu desu.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T16:57:31.450693"
     }
   ],
-  "last_updated": "2026-12-13T09:30:09.152151"
+  "last_updated": "2026-12-13T16:57:31.450695"
 }
