@@ -32402,7 +32402,28 @@
       "transliteration": "Hakkiri itte, tsugi e ikou.",
       "category": "Confidence",
       "generated_at": "2026-12-12T17:33:56.262964"
+    },
+    {
+      "english": "Where can I try this on?",
+      "japanese": "これ、どこで試着できますか。",
+      "transliteration": "Kore, doko de shichaku dekimasu ka.",
+      "category": "Clothes",
+      "generated_at": "2026-12-13T01:48:01.957985"
+    },
+    {
+      "english": "Do you have this in my size?",
+      "japanese": "このサイズはありますか。",
+      "transliteration": "Kono saizu wa arimasu ka.",
+      "category": "Clothes",
+      "generated_at": "2026-12-13T01:48:01.957999"
+    },
+    {
+      "english": "I need a new belt, please.",
+      "japanese": "ベルトを新しくしたいです。",
+      "transliteration": "Beruto o atarashiku shitai desu.",
+      "category": "Clothes",
+      "generated_at": "2026-12-13T01:48:01.958001"
     }
   ],
-  "last_updated": "2026-12-12T17:33:56.262965"
+  "last_updated": "2026-12-13T01:48:01.958005"
 }
