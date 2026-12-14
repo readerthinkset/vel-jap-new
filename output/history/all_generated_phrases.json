@@ -32507,7 +32507,28 @@
       "transliteration": "Tamanegi wa irenaide kudasai. Onegaishimasu.",
       "category": "Restaurant",
       "generated_at": "2026-12-14T09:54:22.700443"
+    },
+    {
+      "english": "I open the window, morning air feels good.",
+      "japanese": "窓を開けて、朝の空気が気持ちいい。",
+      "transliteration": "Mado o akete, asa no kūki ga kimochiii.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T18:14:25.653391"
+    },
+    {
+      "english": "I drink water, then I head to wash up.",
+      "japanese": "水を飲んでから、身支度する。",
+      "transliteration": "Mizu o nonde kara, mishidō suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T18:14:25.653406"
+    },
+    {
+      "english": "I shower quickly, and get ready.",
+      "japanese": "さっとシャワーして、用意する。",
+      "transliteration": "Satto shawā shite, yōi suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T18:14:25.653407"
     }
   ],
-  "last_updated": "2026-12-14T09:54:22.700445"
+  "last_updated": "2026-12-14T18:14:25.653409"
 }
