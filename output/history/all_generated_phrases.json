@@ -32486,7 +32486,28 @@
       "transliteration": "Memai ga shimasu, suwatte mo ii desu ka.",
       "category": "Health",
       "generated_at": "2026-12-14T01:34:23.395246"
+    },
+    {
+      "english": "Can we get a kids' menu?",
+      "japanese": "子ども用のメニューはありますか？",
+      "transliteration": "Kodomo-yō no menyū wa arimasu ka?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:54:22.700425"
+    },
+    {
+      "english": "I have an allergy to peanuts.",
+      "japanese": "ピーナッツのアレルギーがあります。",
+      "transliteration": "Pīnattsu no arerugī ga arimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:54:22.700442"
+    },
+    {
+      "english": "No onions, please. Thank you.",
+      "japanese": "玉ねぎは入れないでください。お願いします。",
+      "transliteration": "Tamanegi wa irenaide kudasai. Onegaishimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:54:22.700443"
     }
   ],
-  "last_updated": "2026-12-14T01:34:23.395248"
+  "last_updated": "2026-12-14T09:54:22.700445"
 }
