@@ -32465,7 +32465,28 @@
       "transliteration": "Kyou, koochi wa kibishii kedo shinsetsu desu.",
       "category": "Sports",
       "generated_at": "2026-12-13T16:57:31.450693"
+    },
+    {
+      "english": "I have a fever, I feel weak.",
+      "japanese": "熱がある、だるいです。",
+      "transliteration": "Netsu ga aru, darui desu.",
+      "category": "Health",
+      "generated_at": "2026-12-14T01:34:23.395233"
+    },
+    {
+      "english": "My back hurts, please help me.",
+      "japanese": "腰が痛いです、助けてください。",
+      "transliteration": "Koshi ga itai desu, tasukete kudasai.",
+      "category": "Health",
+      "generated_at": "2026-12-14T01:34:23.395244"
+    },
+    {
+      "english": "I feel dizzy, should I sit?",
+      "japanese": "めまいがします、座ってもいいですか。",
+      "transliteration": "Memai ga shimasu, suwatte mo ii desu ka.",
+      "category": "Health",
+      "generated_at": "2026-12-14T01:34:23.395246"
     }
   ],
-  "last_updated": "2026-12-13T16:57:31.450695"
+  "last_updated": "2026-12-14T01:34:23.395248"
 }
