@@ -32528,7 +32528,28 @@
       "transliteration": "Satto shawā shite, yōi suru.",
       "category": "Daily Routine",
       "generated_at": "2026-12-14T18:14:25.653407"
+    },
+    {
+      "english": "I need to deposit cash today.",
+      "japanese": "今日、現金を入金したいです。",
+      "transliteration": "Kyou, genkin o nyuukin shitai desu.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T07:18:45.027353"
+    },
+    {
+      "english": "Can I withdraw money from this ATM?",
+      "japanese": "このATMでおろせますか。",
+      "transliteration": "Kono ATM de orosemasu ka.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T07:18:45.027366"
+    },
+    {
+      "english": "My card was declined at the store.",
+      "japanese": "店でカードが使えませんでした。",
+      "transliteration": "Mise de kaado ga tsukaemasendeshita.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T07:18:45.027368"
     }
   ],
-  "last_updated": "2026-12-14T18:14:25.653409"
+  "last_updated": "2026-12-15T07:18:45.027369"
 }
