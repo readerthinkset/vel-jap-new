@@ -32549,7 +32549,28 @@
       "transliteration": "Mise de kaado ga tsukaemasendeshita.",
       "category": "Finance",
       "generated_at": "2026-12-15T07:18:45.027368"
+    },
+    {
+      "english": "Go straight, then take the next street.",
+      "japanese": "まっすぐ行って、次の通りを曲がってください。",
+      "transliteration": "Massugu itte, tsugi no dori o magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T15:57:53.887523"
+    },
+    {
+      "english": "Turn left, and keep walking slowly.",
+      "japanese": "左に曲がって、ゆっくり歩いてください。",
+      "transliteration": "Hidari ni magatte, yukkuri arukite kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T15:57:53.887541"
+    },
+    {
+      "english": "Take the second right, then stop.",
+      "japanese": "二つ目を右に曲がって、止まってください。",
+      "transliteration": "Futatsume o migi ni magatte, tomatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T15:57:53.887543"
     }
   ],
-  "last_updated": "2026-12-15T07:18:45.027369"
+  "last_updated": "2026-12-15T15:57:53.887545"
 }
