@@ -32591,7 +32591,28 @@
       "transliteration": "Hitsuyouna koto o yasashiku tsutaeyou",
       "category": "Purpose",
       "generated_at": "2026-12-15T22:26:51.691436"
+    },
+    {
+      "english": "Today, the room feels calm green.",
+      "japanese": "きょう、部屋は落ち着いた緑だよ。",
+      "transliteration": "Kyou, heya wa ochitsuita midori da yo.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T04:39:16.479906"
+    },
+    {
+      "english": "That sweater is dark navy, not black.",
+      "japanese": "そのセーターは紺色で、黒じゃないよ。",
+      "transliteration": "Sono seetaa wa koniro de, kuro janai yo.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T04:39:16.479918"
+    },
+    {
+      "english": "Your eyes look clear blue.",
+      "japanese": "あなたの目は澄んだ青に見える。",
+      "transliteration": "Anata no me wa sunda ao ni mieru.",
+      "category": "Colors",
+      "generated_at": "2026-12-16T04:39:16.479919"
     }
   ],
-  "last_updated": "2026-12-15T22:26:51.691438"
+  "last_updated": "2026-12-16T04:39:16.479920"
 }
