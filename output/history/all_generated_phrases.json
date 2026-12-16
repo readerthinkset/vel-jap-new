@@ -32654,7 +32654,28 @@
       "transliteration": "Kanji ni yorisotte, hanashi wa oku.",
       "category": "Mindfulness",
       "generated_at": "2026-12-16T13:51:55.011936"
+    },
+    {
+      "english": "I feel a little uneasy, today.",
+      "japanese": "今日は少し落ち着かないです。",
+      "transliteration": "Kyou wa sukoshi ochitsukanai desu.",
+      "category": "Feelings",
+      "generated_at": "2026-12-16T19:47:20.268214"
+    },
+    {
+      "english": "My mind is racing, right now.",
+      "japanese": "今、頭の中が走ってる。",
+      "transliteration": "Ima, atama no naka ga hashitteru.",
+      "category": "Feelings",
+      "generated_at": "2026-12-16T19:47:20.268227"
+    },
+    {
+      "english": "I’m grateful, for all of this.",
+      "japanese": "これには感謝してる。",
+      "transliteration": "Kore ni wa kansha shiteru.",
+      "category": "Feelings",
+      "generated_at": "2026-12-16T19:47:20.268229"
     }
   ],
-  "last_updated": "2026-12-16T13:51:55.011937"
+  "last_updated": "2026-12-16T19:47:20.268231"
 }
