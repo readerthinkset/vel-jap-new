@@ -32717,7 +32717,28 @@
       "transliteration": "Shoubun o hikaeme ni shite kudasai.",
       "category": "Food",
       "generated_at": "2026-12-17T09:04:09.770220"
+    },
+    {
+      "english": "Inhale, relax your shoulders, breathe out slowly.",
+      "japanese": "息を吸って、肩の力を抜いて、ゆっくり吐くよ。",
+      "transliteration": "Iki o sutte, kata no chikara o nuku te, yukkuri hakuyo.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T16:16:19.190565"
+    },
+    {
+      "english": "Switch gears, take it one step.",
+      "japanese": "気持ちを切り替えて、ひとつずつ進もう。",
+      "transliteration": "Kimochi o kirikaete, hitotsu zutsu susumou.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T16:16:19.190582"
+    },
+    {
+      "english": "Let go of tension, feel steady.",
+      "japanese": "力を抜いて、落ち着きを取り戻そう。",
+      "transliteration": "Chikara o nuite, ochi tsuki o tori modoso.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T16:16:19.190583"
     }
   ],
-  "last_updated": "2026-12-17T09:04:09.770221"
+  "last_updated": "2026-12-17T16:16:19.190585"
 }
