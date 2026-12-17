@@ -32696,7 +32696,28 @@
       "transliteration": "Kokoro o yasumasete, soshite kibou shite.",
       "category": "Hope",
       "generated_at": "2026-12-17T02:06:09.912110"
+    },
+    {
+      "english": "I’m hungry, is there a set meal?",
+      "japanese": "お腹がすいています、定食はありますか。",
+      "transliteration": "Onaka ga suiteimasu, teishoku wa arimasu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-17T09:04:09.770202"
+    },
+    {
+      "english": "Can I taste it before ordering?",
+      "japanese": "注文する前に少し試していいですか。",
+      "transliteration": "Chuumon suru mae ni sukoshi tameshite ii desu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-17T09:04:09.770217"
+    },
+    {
+      "english": "Please make it less salty for me.",
+      "japanese": "塩分を控えめにしてください。",
+      "transliteration": "Shoubun o hikaeme ni shite kudasai.",
+      "category": "Food",
+      "generated_at": "2026-12-17T09:04:09.770220"
     }
   ],
-  "last_updated": "2026-12-17T02:06:09.912112"
+  "last_updated": "2026-12-17T09:04:09.770221"
 }
