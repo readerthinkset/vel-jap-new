@@ -32780,7 +32780,28 @@
       "transliteration": "Nettowaaku joutai o kakunin shite kudasai.",
       "category": "Technology",
       "generated_at": "2026-12-18T09:00:35.910456"
+    },
+    {
+      "english": "Help! I’m bleeding badly, please.",
+      "japanese": "たすけて！私はひどく出血しています。",
+      "transliteration": "Tasukete! Watashi wa hido ku shukketsu shiteimasu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T16:03:33.066379"
+    },
+    {
+      "english": "My arm is hurt, call for help.",
+      "japanese": "腕をけがしました、助けてください。",
+      "transliteration": "Ude o kega shimashita, tasukete kudasai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T16:03:33.066392"
+    },
+    {
+      "english": "I think I’m having a stroke.",
+      "japanese": "脳卒中かもしれません。",
+      "transliteration": "Nozosocchu ka mo shiremasen.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T16:03:33.066394"
     }
   ],
-  "last_updated": "2026-12-18T09:00:35.910459"
+  "last_updated": "2026-12-18T16:03:33.066396"
 }
