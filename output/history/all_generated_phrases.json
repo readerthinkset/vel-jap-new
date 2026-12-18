@@ -32759,7 +32759,28 @@
       "transliteration": "Bunpou no ru-ru o tokidoki wasuremasu.",
       "category": "Education",
       "generated_at": "2026-12-18T01:17:12.318267"
+    },
+    {
+      "english": "I can’t access my account.",
+      "japanese": "アカウントにアクセスできません。",
+      "transliteration": "Akaunto ni akusesu dekimasen.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T09:00:35.910437"
+    },
+    {
+      "english": "The page loads slowly today.",
+      "japanese": "今日はページの読み込みが遅いです。",
+      "transliteration": "Kyou wa pēji no yomikomi ga osoi desu.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T09:00:35.910454"
+    },
+    {
+      "english": "Please check the network status.",
+      "japanese": "ネットワーク状態を確認してください。",
+      "transliteration": "Nettowaaku joutai o kakunin shite kudasai.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T09:00:35.910456"
     }
   ],
-  "last_updated": "2026-12-18T01:17:12.318269"
+  "last_updated": "2026-12-18T09:00:35.910459"
 }
