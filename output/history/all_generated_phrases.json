@@ -32801,7 +32801,28 @@
       "transliteration": "Nozosocchu ka mo shiremasen.",
       "category": "Emergency",
       "generated_at": "2026-12-18T16:03:33.066394"
+    },
+    {
+      "english": "Even when it hurts, keep moving.",
+      "japanese": "痛くても、動き続けよう。",
+      "transliteration": "Itakutemo, ugki tsuzukeyou.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T01:04:19.198322"
+    },
+    {
+      "english": "Show up, even on slow days.",
+      "japanese": "ゆっくりの日でも、来よう。",
+      "transliteration": "Yukkuri na hi demo, koyou.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T01:04:19.198334"
+    },
+    {
+      "english": "Breathe deep, then push a little.",
+      "japanese": "深呼吸して、もう少し押そう。",
+      "transliteration": "Shin kokyu shite, mou sukoshi osou.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T01:04:19.198336"
     }
   ],
-  "last_updated": "2026-12-18T16:03:33.066396"
+  "last_updated": "2026-12-19T01:04:19.198341"
 }
