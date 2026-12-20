@@ -32864,7 +32864,28 @@
       "transliteration": "Kuraberu no o yamete, jibun o sodatayō.",
       "category": "Wisdom",
       "generated_at": "2026-12-19T15:21:36.987487"
+    },
+    {
+      "english": "Hello! How have you been lately?",
+      "japanese": "こんにちは！最近どうしていましたか。",
+      "transliteration": "Konnichiwa! Saikin dō shite imashita ka.",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:33:03.091751"
+    },
+    {
+      "english": "Good morning, are you doing well today?",
+      "japanese": "おはようございます、今日は元気ですか。",
+      "transliteration": "Ohayō gozaimasu, kyō wa genki desu ka.",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:33:03.091777"
+    },
+    {
+      "english": "Hey, what’s your plan for today?",
+      "japanese": "ねえ、今日はどうするの？",
+      "transliteration": "Nē, kyō wa dō suru no?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:33:03.091780"
     }
   ],
-  "last_updated": "2026-12-19T15:21:36.987489"
+  "last_updated": "2026-12-20T00:33:03.091782"
 }
