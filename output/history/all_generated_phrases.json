@@ -32906,7 +32906,28 @@
       "transliteration": "Wakattemoraete, kyou wa tasukatta yo.",
       "category": "Gratitude",
       "generated_at": "2026-12-20T08:53:54.426902"
+    },
+    {
+      "english": "Where can I find this track?",
+      "japanese": "この曲、どこで聴けますか。",
+      "transliteration": "Kono kyoku, doko de kikemasu ka.",
+      "category": "Music",
+      "generated_at": "2026-12-20T15:32:22.261646"
+    },
+    {
+      "english": "Turn it up a bit, please.",
+      "japanese": "もう少し音量を上げてください。",
+      "transliteration": "Mou sukoshi onryou o agete kudasai.",
+      "category": "Music",
+      "generated_at": "2026-12-20T15:32:22.261659"
+    },
+    {
+      "english": "That chorus is stuck in my head.",
+      "japanese": "サビが頭から離れない。",
+      "transliteration": "Sabi ga atama kara hanarenai.",
+      "category": "Music",
+      "generated_at": "2026-12-20T15:32:22.261661"
     }
   ],
-  "last_updated": "2026-12-20T08:53:54.426904"
+  "last_updated": "2026-12-20T15:32:22.261662"
 }
