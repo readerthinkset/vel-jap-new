@@ -32885,7 +32885,28 @@
       "transliteration": "Nē, kyō wa dō suru no?",
       "category": "Greetings",
       "generated_at": "2026-12-20T00:33:03.091780"
+    },
+    {
+      "english": "Thank you for your warm encouragement.",
+      "japanese": "励ましをありがとう。",
+      "transliteration": "Reishimai o arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:53:54.426889"
+    },
+    {
+      "english": "Thanks for making time for me.",
+      "japanese": "時間をつくってくれてありがとう。",
+      "transliteration": "Jikan o tsukutte kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:53:54.426900"
+    },
+    {
+      "english": "Thank you, I felt understood today.",
+      "japanese": "わかってもらえて、今日は助かったよ。",
+      "transliteration": "Wakattemoraete, kyou wa tasukatta yo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T08:53:54.426902"
     }
   ],
-  "last_updated": "2026-12-20T00:33:03.091782"
+  "last_updated": "2026-12-20T08:53:54.426904"
 }
