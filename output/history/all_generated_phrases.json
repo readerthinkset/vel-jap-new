@@ -32969,7 +32969,28 @@
       "transliteration": "Kare wa ayatte, honki datta.",
       "category": "Relationships",
       "generated_at": "2026-12-21T09:55:35.414595"
+    },
+    {
+      "english": "My neck is tight today.",
+      "japanese": "首が今日は張っています。",
+      "transliteration": "Kubi ga kyou wa haratte imasu.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-21T19:41:11.018501"
+    },
+    {
+      "english": "My shoulder is aching right now.",
+      "japanese": "今、肩が痛いです。",
+      "transliteration": "Ima, kata ga itai desu.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-21T19:41:11.018512"
+    },
+    {
+      "english": "I think I strained my arm.",
+      "japanese": "腕を痛めたかも。",
+      "transliteration": "Ude o itameta kamo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-21T19:41:11.018514"
     }
   ],
-  "last_updated": "2026-12-21T09:55:35.414597"
+  "last_updated": "2026-12-21T19:41:11.018516"
 }
