@@ -32948,7 +32948,28 @@
       "transliteration": "Kore o kaite moraemasu ka.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-21T00:58:22.750652"
+    },
+    {
+      "english": "We kissed, and laughed for a moment.",
+      "japanese": "私たちはキスして, しばらく笑った。",
+      "transliteration": "Watashitachi wa kisu shite, shiburaku waratta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T09:55:35.414580"
+    },
+    {
+      "english": "She sent a sweet message, today.",
+      "japanese": "彼女は甘いメッセージを送ってくれた。",
+      "transliteration": "Kanojo wa amai messeeji o okutte kureta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T09:55:35.414593"
+    },
+    {
+      "english": "He apologized, and meant it.",
+      "japanese": "彼は謝って, 本気だった。",
+      "transliteration": "Kare wa ayatte, honki datta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-21T09:55:35.414595"
     }
   ],
-  "last_updated": "2026-12-21T00:58:22.750654"
+  "last_updated": "2026-12-21T09:55:35.414597"
 }
