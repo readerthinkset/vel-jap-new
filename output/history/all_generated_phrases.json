@@ -32927,7 +32927,28 @@
       "transliteration": "Sabi ga atama kara hanarenai.",
       "category": "Music",
       "generated_at": "2026-12-20T15:32:22.261661"
+    },
+    {
+      "english": "Please help me find this address.",
+      "japanese": "この住所を探すのを手伝ってください。",
+      "transliteration": "Kono jūsho o sagasu no o tetsudatte kudasai.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:58:22.750636"
+    },
+    {
+      "english": "I’d like to change my seat, please.",
+      "japanese": "席を替えたいです、お願いします。",
+      "transliteration": "Seki o kaetai desu, onegaishimasu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:58:22.750651"
+    },
+    {
+      "english": "Could you write it down for me?",
+      "japanese": "これを書いてもらえますか。",
+      "transliteration": "Kore o kaite moraemasu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:58:22.750652"
     }
   ],
-  "last_updated": "2026-12-20T15:32:22.261662"
+  "last_updated": "2026-12-21T00:58:22.750654"
 }
