@@ -33053,7 +33053,28 @@
       "transliteration": "Shibuya made dore kurai kakarimasu ka",
       "category": "Travel",
       "generated_at": "2026-12-23T09:23:44.959269"
+    },
+    {
+      "english": "I’m from the U.S., by the way.",
+      "japanese": "ちなみに、私はアメリカ出身です。",
+      "transliteration": "Tokini wa, watashi wa Amerika shusshin desu.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T17:00:58.937786"
+    },
+    {
+      "english": "Could I borrow your umbrella today?",
+      "japanese": "今日、傘を借りてもいいですか。",
+      "transliteration": "Kyou, kasa o karite mo ii desu ka.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T17:00:58.937803"
+    },
+    {
+      "english": "Sorry, I’m running a few minutes late.",
+      "japanese": "すみません、少し遅れています。",
+      "transliteration": "Sumimasen, sukoshi okurete imasu.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T17:00:58.937804"
     }
   ],
-  "last_updated": "2026-12-23T09:23:44.959273"
+  "last_updated": "2026-12-23T17:00:58.937806"
 }
