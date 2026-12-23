@@ -33032,7 +33032,28 @@
       "transliteration": "Kyou no koto, hanasou.",
       "category": "Friendship",
       "generated_at": "2026-12-23T02:00:03.292369"
+    },
+    {
+      "english": "Could you recommend a good ramen shop?",
+      "japanese": "おすすめのラーメン屋はありますか。",
+      "transliteration": "Osusume no ramaan-ya wa arimasu ka",
+      "category": "Travel",
+      "generated_at": "2026-12-23T09:23:44.959248"
+    },
+    {
+      "english": "What platform does the next train leave from?",
+      "japanese": "次の電車は何番線ですか。",
+      "transliteration": "Tsugi no densha wa nanban-sen desu ka",
+      "category": "Travel",
+      "generated_at": "2026-12-23T09:23:44.959265"
+    },
+    {
+      "english": "How long does it take to Shibuya?",
+      "japanese": "渋谷までどれくらいかかりますか。",
+      "transliteration": "Shibuya made dore kurai kakarimasu ka",
+      "category": "Travel",
+      "generated_at": "2026-12-23T09:23:44.959269"
     }
   ],
-  "last_updated": "2026-12-23T02:00:03.292372"
+  "last_updated": "2026-12-23T09:23:44.959273"
 }
