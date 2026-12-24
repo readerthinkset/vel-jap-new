@@ -33095,7 +33095,28 @@
       "transliteration": "Daijōbu, mata hajimeyō.",
       "category": "Patience",
       "generated_at": "2026-12-24T02:18:13.482866"
+    },
+    {
+      "english": "Where’s the zipper on this jacket?",
+      "japanese": "このジャケットのファスナーはどこですか。",
+      "transliteration": "Kono jaketto no fasunaa wa doko desu ka.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T09:40:17.299206"
+    },
+    {
+      "english": "I can’t button my shirt today.",
+      "japanese": "今日はシャツのボタンが留まりません。",
+      "transliteration": "Kyou wa shatsu no botan ga tomariません.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T09:40:17.299225"
+    },
+    {
+      "english": "These socks match my shoes.",
+      "japanese": "この靴下、靴と色が合います。",
+      "transliteration": "Kono kutsushita, kutsu to iro ga aimasu.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T09:40:17.299227"
     }
   ],
-  "last_updated": "2026-12-24T02:18:13.482867"
+  "last_updated": "2026-12-24T09:40:17.299229"
 }
