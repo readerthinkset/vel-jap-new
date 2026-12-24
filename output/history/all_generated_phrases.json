@@ -33074,7 +33074,28 @@
       "transliteration": "Sumimasen, sukoshi okurete imasu.",
       "category": "Culture",
       "generated_at": "2026-12-23T17:00:58.937804"
+    },
+    {
+      "english": "Take a breath, calm down first.",
+      "japanese": "ひと呼吸して、まず落ち着いてください。",
+      "transliteration": "Hito kyūshoku shite, mazu ochitsuite kudasai.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:18:13.482849"
+    },
+    {
+      "english": "Slow is fine, just keep going.",
+      "japanese": "ゆっくりでいいから、続けてね。",
+      "transliteration": "Yukkuri de ii kara, tsuzukete ne.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:18:13.482864"
+    },
+    {
+      "english": "We can start again, no problem.",
+      "japanese": "大丈夫、また始めよう。",
+      "transliteration": "Daijōbu, mata hajimeyō.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:18:13.482866"
     }
   ],
-  "last_updated": "2026-12-23T17:00:58.937806"
+  "last_updated": "2026-12-24T02:18:13.482867"
 }
