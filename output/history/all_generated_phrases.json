@@ -33158,7 +33158,28 @@
       "transliteration": "Shinpai wa nagashite, mae o muku.",
       "category": "Positive Life",
       "generated_at": "2026-12-25T02:14:02.356464"
+    },
+    {
+      "english": "I think of you, every morning.",
+      "japanese": "毎朝、あなたを思い出します。",
+      "transliteration": "Maiasa, anata o omoidasu",
+      "category": "Love",
+      "generated_at": "2026-12-25T09:42:32.611014"
+    },
+    {
+      "english": "When you speak, my worries fade.",
+      "japanese": "あなたが話すと、心配が消えます。",
+      "transliteration": "Anata ga hanasu to, shinpai ga kiesu",
+      "category": "Love",
+      "generated_at": "2026-12-25T09:42:32.611030"
+    },
+    {
+      "english": "I want to be near you.",
+      "japanese": "あなたのそばにいたいです。",
+      "transliteration": "Anata no soba ni itai desu",
+      "category": "Love",
+      "generated_at": "2026-12-25T09:42:32.611031"
     }
   ],
-  "last_updated": "2026-12-25T02:14:02.356466"
+  "last_updated": "2026-12-25T09:42:32.611033"
 }
