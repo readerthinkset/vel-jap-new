@@ -33179,7 +33179,28 @@
       "transliteration": "Anata no soba ni itai desu",
       "category": "Love",
       "generated_at": "2026-12-25T09:42:32.611031"
+    },
+    {
+      "english": "My dad is cooking dinner right now.",
+      "japanese": "父は今、夕飯を作っています。",
+      "transliteration": "Chichi wa ima, yuuhan o tsukutte imasu.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T17:01:32.302272"
+    },
+    {
+      "english": "My mother asked me to clean up.",
+      "japanese": "母に片づけてと言われました。",
+      "transliteration": "Haha ni katazukete to iwaremashita.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T17:01:32.302286"
+    },
+    {
+      "english": "I’m bringing my mom a book.",
+      "japanese": "母に本を持っていきます。",
+      "transliteration": "Haha ni hon o motte ikimasu.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T17:01:32.302288"
     }
   ],
-  "last_updated": "2026-12-25T09:42:32.611033"
+  "last_updated": "2026-12-25T17:01:32.302290"
 }
