@@ -33200,7 +33200,28 @@
       "transliteration": "Haha ni hon o motte ikimasu.",
       "category": "Family Terms",
       "generated_at": "2026-12-25T17:01:32.302288"
+    },
+    {
+      "english": "I grab my bag, then head out.",
+      "japanese": "カバンをつかんで、出かけるよ。",
+      "transliteration": "Kaban o tsukande, dekakeru yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T02:04:44.976250"
+    },
+    {
+      "english": "I pour tea, and take a sip.",
+      "japanese": "お茶を入れて、一口飲む。",
+      "transliteration": "Ocha o irete, hitokuchi nomu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T02:04:44.976265"
+    },
+    {
+      "english": "I wash dishes, while listening to music.",
+      "japanese": "音楽を聴きながら、食器を洗う。",
+      "transliteration": "Ongaku o kikinagara, shokki o arau.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T02:04:44.976267"
     }
   ],
-  "last_updated": "2026-12-25T17:01:32.302290"
+  "last_updated": "2026-12-26T02:04:44.976268"
 }
