@@ -33242,7 +33242,28 @@
       "transliteration": "Chotto, ima nanji dakk e.",
       "category": "Time",
       "generated_at": "2026-12-26T09:16:35.672132"
+    },
+    {
+      "english": "Calm down, you can handle this.",
+      "japanese": "落ち着いて、これはできるよ。",
+      "transliteration": "Ochitsuite, kore wa dekiru yo.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:00:58.764729"
+    },
+    {
+      "english": "One more try, and you’ll improve.",
+      "japanese": "もう一回、きっと伸びるよ。",
+      "transliteration": "Mou ikkai, kitto nobiru yo.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:00:58.764750"
+    },
+    {
+      "english": "Keep your focus, you’re almost there.",
+      "japanese": "集中して、もうすぐだよ。",
+      "transliteration": "Shuchuu shite, mou sugu da yo.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:00:58.764752"
     }
   ],
-  "last_updated": "2026-12-26T09:16:35.672134"
+  "last_updated": "2026-12-26T16:00:58.764755"
 }
