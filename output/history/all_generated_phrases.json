@@ -33221,7 +33221,28 @@
       "transliteration": "Ongaku o kikinagara, shokki o arau.",
       "category": "Daily Routine",
       "generated_at": "2026-12-26T02:04:44.976267"
+    },
+    {
+      "english": "Do you know the time, by chance?",
+      "japanese": "よければ、今の時間、わかりますか。",
+      "transliteration": "Yoke reba, ima no jikan, wakarimasu ka.",
+      "category": "Time",
+      "generated_at": "2026-12-26T09:16:35.672118"
+    },
+    {
+      "english": "It’s six thirty, give or take.",
+      "japanese": "たぶん6時半です。",
+      "transliteration": "Tabun rokuji han desu.",
+      "category": "Time",
+      "generated_at": "2026-12-26T09:16:35.672130"
+    },
+    {
+      "english": "Wait, what time is it now?",
+      "japanese": "ちょっと、今何時だっけ。",
+      "transliteration": "Chotto, ima nanji dakk e.",
+      "category": "Time",
+      "generated_at": "2026-12-26T09:16:35.672132"
     }
   ],
-  "last_updated": "2026-12-26T02:04:44.976268"
+  "last_updated": "2026-12-26T09:16:35.672134"
 }
