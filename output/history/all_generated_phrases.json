@@ -33326,7 +33326,28 @@
       "transliteration": "Wakaranai koto wa, enryo naku ki kou.",
       "category": "Inspiration",
       "generated_at": "2026-12-27T16:48:16.873970"
+    },
+    {
+      "english": "I’d like to buy this, please.",
+      "japanese": "これを買いたいです。",
+      "transliteration": "Kore o kaitai desu.",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:58:36.041653"
+    },
+    {
+      "english": "Do you have this in white?",
+      "japanese": "これ、白はありますか。",
+      "transliteration": "Kore, shiro wa arimasu ka.",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:58:36.041666"
+    },
+    {
+      "english": "Is there a discount for members?",
+      "japanese": "会員割引はありますか。",
+      "transliteration": "Kaiin waribiki wa arimasu ka.",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:58:36.041668"
     }
   ],
-  "last_updated": "2026-12-27T16:48:16.873972"
+  "last_updated": "2026-12-28T01:58:36.041670"
 }
