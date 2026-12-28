@@ -33368,7 +33368,28 @@
       "transliteration": "Kyou wa kanpeki yori seichou o senbou.",
       "category": "Purpose",
       "generated_at": "2026-12-28T10:39:03.555304"
+    },
+    {
+      "english": "I think I’m getting sick, today.",
+      "japanese": "今日は、風邪かもしれません。",
+      "transliteration": "Kyou wa, kaze ka mo shiremasen.",
+      "category": "Health",
+      "generated_at": "2026-12-28T20:36:55.851763"
+    },
+    {
+      "english": "My stomach hurts, can I sit?",
+      "japanese": "お腹が痛いです、座っていいですか。",
+      "transliteration": "Onaka ga itai desu, suwatte ii desu ka.",
+      "category": "Health",
+      "generated_at": "2026-12-28T20:36:55.851781"
+    },
+    {
+      "english": "I have nausea, please give water.",
+      "japanese": "気分が悪いです、水をください。",
+      "transliteration": "Kibun ga warui desu, mizu o kudasai.",
+      "category": "Health",
+      "generated_at": "2026-12-28T20:36:55.851782"
     }
   ],
-  "last_updated": "2026-12-28T10:39:03.555306"
+  "last_updated": "2026-12-28T20:36:55.851784"
 }
