@@ -33389,7 +33389,28 @@
       "transliteration": "Kibun ga warui desu, mizu o kudasai.",
       "category": "Health",
       "generated_at": "2026-12-28T20:36:55.851782"
+    },
+    {
+      "english": "Inhale gently, exhale a little longer.",
+      "japanese": "ゆっくり吸って、少し長く吐いてね。",
+      "transliteration": "Yukkuri sutte, sukoshi nagaku haite ne.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T04:09:46.606543"
+    },
+    {
+      "english": "Feel your breath, without trying to change.",
+      "japanese": "息を感じて、変えなくていいよ。",
+      "transliteration": "Iki o kanjite, kaenakute ii yo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T04:09:46.606556"
+    },
+    {
+      "english": "Let your mind settle, even now.",
+      "japanese": "心を落ち着けて、今も大丈夫。",
+      "transliteration": "Kokoro o ochitsukete, ima mo daijoubu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T04:09:46.606558"
     }
   ],
-  "last_updated": "2026-12-28T20:36:55.851784"
+  "last_updated": "2026-12-29T04:09:46.606560"
 }
