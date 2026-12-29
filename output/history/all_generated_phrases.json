@@ -33410,7 +33410,28 @@
       "transliteration": "Kokoro o ochitsukete, ima mo daijoubu.",
       "category": "Mindfulness",
       "generated_at": "2026-12-29T04:09:46.606558"
+    },
+    {
+      "english": "Go straight for a bit, then stop.",
+      "japanese": "まっすぐ少し行って、そこで止まってください。",
+      "transliteration": "Massugu sukoshi itte, soko de tomatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:17:26.170601"
+    },
+    {
+      "english": "Cross the street, then head this way.",
+      "japanese": "道を渡ってから、こっちへ行ってください。",
+      "transliteration": "Michi o watatte kara, kocchi e itte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:17:26.170618"
+    },
+    {
+      "english": "Turn left here, please be careful.",
+      "japanese": "ここで左に曲がってください、気をつけて。",
+      "transliteration": "Koko de hidari ni magatte kudasai, ki o tsukete.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:17:26.170620"
     }
   ],
-  "last_updated": "2026-12-29T04:09:46.606560"
+  "last_updated": "2026-12-29T10:17:26.170622"
 }
