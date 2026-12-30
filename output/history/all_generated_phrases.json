@@ -33494,7 +33494,28 @@
       "transliteration": "Kyou wa sukoshi taikutsu da.",
       "category": "Feelings",
       "generated_at": "2026-12-30T10:08:15.030450"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "japanese": "今日のおすすめメニューは何ですか？",
+      "transliteration": "Kyou no osusume menyuu wa nan desu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-30T17:27:29.814282"
+    },
+    {
+      "english": "I’d like it mild, please.",
+      "japanese": "辛さは控えめでお願いします。",
+      "transliteration": "Karasa wa hikaeme de onegaishimasu.",
+      "category": "Food",
+      "generated_at": "2026-12-30T17:27:29.814297"
+    },
+    {
+      "english": "Is this dish gluten-free?",
+      "japanese": "この料理はグルテンフリーですか？",
+      "transliteration": "Kono ryouri wa Guruten furii desu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-30T17:27:29.814298"
     }
   ],
-  "last_updated": "2026-12-30T10:08:15.030452"
+  "last_updated": "2026-12-30T17:27:29.814300"
 }
