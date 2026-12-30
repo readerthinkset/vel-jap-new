@@ -33473,7 +33473,28 @@
       "transliteration": "Kibou o motte, massugu susumou",
       "category": "Hope",
       "generated_at": "2026-12-30T02:30:52.376591"
+    },
+    {
+      "english": "I feel safe, right now.",
+      "japanese": "いま、安心している。",
+      "transliteration": "Ima, anshin shite iru.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:15.030433"
+    },
+    {
+      "english": "My shoulders are tense, suddenly.",
+      "japanese": "急に肩がこわばる。",
+      "transliteration": "Kyuu ni kata ga kowabaru.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:15.030448"
+    },
+    {
+      "english": "I’m a bit bored, today.",
+      "japanese": "今日は少し退屈だ。",
+      "transliteration": "Kyou wa sukoshi taikutsu da.",
+      "category": "Feelings",
+      "generated_at": "2026-12-30T10:08:15.030450"
     }
   ],
-  "last_updated": "2026-12-30T02:30:52.376592"
+  "last_updated": "2026-12-30T10:08:15.030452"
 }
