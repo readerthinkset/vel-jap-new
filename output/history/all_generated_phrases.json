@@ -33536,7 +33536,28 @@
       "transliteration": "Kimochi wa karuku, demo ochitsuite.",
       "category": "Balance",
       "generated_at": "2026-12-31T02:38:20.332894"
+    },
+    {
+      "english": "Do you have today’s specials?",
+      "japanese": "本日のおすすめはありますか。",
+      "transliteration": "Honjitsu no osusume wa arimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T09:59:42.102372"
+    },
+    {
+      "english": "We’d like to sit by the window.",
+      "japanese": "窓側に座れますか。",
+      "transliteration": "Madogawa ni suwaremasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T09:59:42.102389"
+    },
+    {
+      "english": "Can we make a reservation for tonight?",
+      "japanese": "今夜の予約はできますか。",
+      "transliteration": "Kon'ya no yoyaku wa dekimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T09:59:42.102391"
     }
   ],
-  "last_updated": "2026-12-31T02:38:20.332896"
+  "last_updated": "2026-12-31T09:59:42.102394"
 }
