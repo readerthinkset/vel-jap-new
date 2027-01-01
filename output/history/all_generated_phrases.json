@@ -33620,7 +33620,28 @@
       "transliteration": "Doku o nonda kamo. Tasukete.",
       "category": "Emergency",
       "generated_at": "2027-01-01T10:30:03.256745"
+    },
+    {
+      "english": "Act, then adjust as you learn.",
+      "japanese": "まず動いて、学びながら調整しよう。",
+      "transliteration": "Mazu uguite, manabi nagara chōsei shiyō.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T17:55:58.398244"
+    },
+    {
+      "english": "You can be brave, and careful.",
+      "japanese": "勇気を持って、慎重に進もう。",
+      "transliteration": "Yūki o motte, shinchō ni susumō.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T17:55:58.398259"
+    },
+    {
+      "english": "Choose honesty, even when it’s hard.",
+      "japanese": "つらくても、正直に選ぼう。",
+      "transliteration": "Tsurakute mo, shōjiki ni erabō.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T17:55:58.398262"
     }
   ],
-  "last_updated": "2027-01-01T10:30:03.256747"
+  "last_updated": "2027-01-01T17:55:58.398264"
 }
