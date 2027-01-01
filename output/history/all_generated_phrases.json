@@ -33599,7 +33599,28 @@
       "transliteration": "Tetsudatte kurete tasukatta, sugoku ureshii.",
       "category": "Kindness",
       "generated_at": "2027-01-01T02:31:34.484690"
+    },
+    {
+      "english": "Call 119 for the fire, please.",
+      "japanese": "火事です。119番へ電話して。",
+      "transliteration": "Kaji desu. 119-ban e denwa shite.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:30:03.256722"
+    },
+    {
+      "english": "There’s smoke—call the fire department.",
+      "japanese": "煙が出てる、消防に連絡して。",
+      "transliteration": "Kemuri ga deteru, shoubou ni renraku shite.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:30:03.256742"
+    },
+    {
+      "english": "Is there any poison here? Please help.",
+      "japanese": "毒を飲んだかも。助けて。",
+      "transliteration": "Doku o nonda kamo. Tasukete.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:30:03.256745"
     }
   ],
-  "last_updated": "2027-01-01T02:31:34.484692"
+  "last_updated": "2027-01-01T10:30:03.256747"
 }
