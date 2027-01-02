@@ -33641,7 +33641,28 @@
       "transliteration": "Tsurakute mo, shōjiki ni erabō.",
       "category": "Wisdom",
       "generated_at": "2027-01-01T17:55:58.398262"
+    },
+    {
+      "english": "I can face this moment.",
+      "japanese": "この瞬間を受け止めます。",
+      "transliteration": "Kono shunkan o uketomesu.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T02:29:10.730964"
+    },
+    {
+      "english": "I’ll speak, even if shaky.",
+      "japanese": "震えていても話します。",
+      "transliteration": "Furuete itemo hanashimasu.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T02:29:10.730981"
+    },
+    {
+      "english": "Small steps count more than fear.",
+      "japanese": "小さな一歩が不安より大事。",
+      "transliteration": "Chiisana ippo ga fuan yori daiji.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T02:29:10.730983"
     }
   ],
-  "last_updated": "2027-01-01T17:55:58.398264"
+  "last_updated": "2027-01-02T02:29:10.730986"
 }
