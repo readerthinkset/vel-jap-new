@@ -33662,7 +33662,28 @@
       "transliteration": "Chiisana ippo ga fuan yori daiji.",
       "category": "Courage",
       "generated_at": "2027-01-02T02:29:10.730983"
+    },
+    {
+      "english": "Slow down, we have time.",
+      "japanese": "ゆっくりで大丈夫、時間あるよ。",
+      "transliteration": "Yukkuri de daijoubu, jikan aru yo.",
+      "category": "Patience",
+      "generated_at": "2027-01-02T09:46:50.494689"
+    },
+    {
+      "english": "Let it settle, then decide.",
+      "japanese": "いったん落ち着かせてから決めて。",
+      "transliteration": "Ittan ochitsukasete kara kimete.",
+      "category": "Patience",
+      "generated_at": "2027-01-02T09:46:50.494709"
+    },
+    {
+      "english": "Wait a moment, I’m not done yet.",
+      "japanese": "少し待って、まだ終わってない。",
+      "transliteration": "Sukoshi matte, mada owatte nai.",
+      "category": "Patience",
+      "generated_at": "2027-01-02T09:46:50.494711"
     }
   ],
-  "last_updated": "2027-01-02T02:29:10.730986"
+  "last_updated": "2027-01-02T09:46:50.494713"
 }
