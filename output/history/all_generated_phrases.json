@@ -33683,7 +33683,28 @@
       "transliteration": "Sukoshi matte, mada owatte nai.",
       "category": "Patience",
       "generated_at": "2027-01-02T09:46:50.494711"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "japanese": "チケットはどこで買えますか。",
+      "transliteration": "Chiketto wa doko de akaemasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T16:45:52.045104"
+    },
+    {
+      "english": "Is it open today?",
+      "japanese": "今日も営業していますか。",
+      "transliteration": "Kyou mo eigyou shite imasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T16:45:52.045116"
+    },
+    {
+      "english": "What’s the Wi-Fi password?",
+      "japanese": "Wi-Fiのパスワードは何ですか。",
+      "transliteration": "Wa-i fa no pasuwa-do wa nan desu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T16:45:52.045118"
     }
   ],
-  "last_updated": "2027-01-02T09:46:50.494713"
+  "last_updated": "2027-01-02T16:45:52.045121"
 }
